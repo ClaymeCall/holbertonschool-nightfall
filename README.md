@@ -178,3 +178,6 @@ Ces comptes sont créés automatiquement au démarrage du backend (voir `src/bac
 | Membre         | `user2@nightfall.com`  | `password123`|
 
 Un visiteur non connecté peut parcourir et rechercher les expériences sans identifiants.
+## AI Usage Disclosure
+
+AI usage on this project was heavy; PR reviews and project management were still done by hand.
